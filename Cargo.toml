@@ -1,0 +1,8 @@
+[workspace]
+members = [
+    "crates/common",
+    "crates/quote_server",
+    "crates/quote_client"
+]
+
+resolver = "2"
